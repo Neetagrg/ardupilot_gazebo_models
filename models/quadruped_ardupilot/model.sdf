@@ -283,7 +283,7 @@
 
     <joint name='imu_joint' type='revolute'>
         <child>imu_link</child>
-        <parent>quadruped_ardupilot::quadruped::base_link</parent>
+        <parent>quadruped::base_link</parent>
         <axis>
             <xyz>0 0 1</xyz>
             <limit>
